@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16T22:08:53.586Z",
+  "generatedAt": "2026-11-23T23:56:58.946Z",
   "sources": {
     "archive": {
       "label": "Jeff Sackmann / Tennis Abstract (Sackmann-format frozen archive)",
@@ -16,12 +16,12 @@
       "provider": "BallDontLie ATP API",
       "directory": "data/latest",
       "from": "2025-01-01",
-      "to": "2026-11-16",
+      "to": "2026-11-23",
       "attribution": "BallDontLie (unofficial aggregated data, not ATP official statistics)",
-      "deltaCount": 997
+      "deltaCount": 1006
     }
   },
-  "latestWeek": "2026-11-16",
+  "latestWeek": "2026-11-23",
   "latestWeekAgeDays": 0,
   "isLatestWeekStale": false,
   "staleThresholdDays": 14,

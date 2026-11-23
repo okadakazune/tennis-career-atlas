@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-16T22:06:53.699Z",
+  "updatedAt": "2026-11-23T23:55:30.456Z",
   "provider": "BallDontLie ATP API",
   "minDate": "2025-01-01",
-  "latestWeek": "2026-11-16",
-  "weeksOnDisk": 98,
-  "weeksUpdatedThisRun": 98,
-  "deltaCountThisRun": 987,
+  "latestWeek": "2026-11-23",
+  "weeksOnDisk": 99,
+  "weeksUpdatedThisRun": 99,
+  "deltaCountThisRun": 996,
   "mappedPlayers": 15
 }
